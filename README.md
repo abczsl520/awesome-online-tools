@@ -25,6 +25,7 @@
 
 - [GoCalc](https://go-calc.com) - 65+ free calculators: BMI, mortgage, percentage, age, GPA, and more.
 - [Calculator.net](https://www.calculator.net) - Financial, fitness, math calculators.
+- [DeedArc Bridging Finance Calculator](https://deedarc.com/quote/) - Estimates net cash, borrowing costs and the repayment gap for UK limited companies arranging a property bridge.
 - [Desmos](https://www.desmos.com/calculator) - Graphing calculator.
 
 ## Text Tools
