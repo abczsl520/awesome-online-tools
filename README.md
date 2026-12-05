@@ -26,6 +26,7 @@
 - [GoCalc](https://go-calc.com) - 65+ free calculators: BMI, mortgage, percentage, age, GPA, and more.
 - [Calculator.net](https://www.calculator.net) - Financial, fitness, math calculators.
 - [Desmos](https://www.desmos.com/calculator) - Graphing calculator.
+- [Toolnest Zone](https://www.toolnestzone.com/) - Free online tools and calculators (roof pitch, concrete, JSON formatter, converters and more). No sign-up, runs in your browser.
 
 ## Text Tools
 
