@@ -38,6 +38,7 @@
 - [RunDev](https://run-dev.com) - 55+ dev tools: JSON formatter, regex tester, Base64 encoder, code minifier.
 - [DevDocs](https://devdocs.io) - API documentation browser.
 - [JSON Editor Online](https://jsoneditoronline.org) - Edit and format JSON.
+- [PostgreSQL COPY CSV HEADER MATCH check](https://kit.chcbz.net/tools/postgres-copy-csv-header-match-review/) - Compare the first CSV record with the ordered destination columns before PostgreSQL imports the file; input stays in the browser.
 
 ## Image Tools
 
