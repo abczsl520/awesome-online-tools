@@ -29,6 +29,7 @@
 
 ## Text Tools
 
+- [Text Tool Shed Sentence Counter](https://texttoolshed.com/sentence-counter/) - Count sentences and see average sentence length and the longest sentence in a draft.
 - [TxtTool](https://txt-tool.com) - 60+ text processing tools: word counter, case converter, diff checker.
 - [TextFixer](https://www.textfixer.com) - Online text tools.
 - [CyberChef](https://gchq.github.io/CyberChef/) - Data analysis and conversion.
