@@ -42,6 +42,7 @@
 ## Image Tools
 
 - [ImgKit](https://img-kit.com) - 50+ image tools: resize, compress, convert, format changer.
+- [Photo Tool Shed Color Palette Generator](https://phototoolshed.com/color-palette-generator/) - Extract colors from a source image and copy their hex values without uploading the picture.
 - [TinyPNG](https://tinypng.com) - Smart PNG and JPEG compression.
 - [Squoosh](https://squoosh.app) - Image compression by Google.
 
