@@ -26,6 +26,7 @@
 - [GoCalc](https://go-calc.com) - 65+ free calculators: BMI, mortgage, percentage, age, GPA, and more.
 - [Calculator.net](https://www.calculator.net) - Financial, fitness, math calculators.
 - [Desmos](https://www.desmos.com/calculator) - Graphing calculator.
+- [Seller Tool Shed Selling Price Calculator](https://sellertoolshed.com/selling-price-calculator/) - Work out a selling price that covers costs and marketplace fees and reaches a target margin.
 
 ## Text Tools
 
