@@ -26,6 +26,7 @@
 - [GoCalc](https://go-calc.com) - 65+ free calculators: BMI, mortgage, percentage, age, GPA, and more.
 - [Calculator.net](https://www.calculator.net) - Financial, fitness, math calculators.
 - [Desmos](https://www.desmos.com/calculator) - Graphing calculator.
+- [Japanese Tea Brew Calculator](https://www.prefecturestea.com/japanese-tea-brew-calculator) - Free browser calculator and multi-steep timer for Japanese green tea leaf-to-water ratios, temperatures, and infusions.
 
 ## Text Tools
 
