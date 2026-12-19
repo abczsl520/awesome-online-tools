@@ -26,6 +26,7 @@
 - [GoCalc](https://go-calc.com) - 65+ free calculators: BMI, mortgage, percentage, age, GPA, and more.
 - [Calculator.net](https://www.calculator.net) - Financial, fitness, math calculators.
 - [Desmos](https://www.desmos.com/calculator) - Graphing calculator.
+- [MasterKey Free Tools](https://masterkeydigital.github.io/masterkey-tools/) - Free money calculators: subscriptions, freelance rate, emergency fund and debt payoff, seller margin, Airbnb profit, estate distribution, contractor bid, SVG icon colorizer.
 
 ## Text Tools
 
