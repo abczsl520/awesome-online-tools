@@ -42,8 +42,9 @@
 ## Image Tools
 
 - [ImgKit](https://img-kit.com) - 50+ image tools: resize, compress, convert, format changer.
-- [TinyPNG](https://tinypng.com) - Smart PNG and JPEG compression.
+- [SnapShrink](https://snapshrink-tools.pages.dev) - Free browser-only image tools: compress, convert, resize, crop and strip EXIF, up to 60 files per batch.
 - [Squoosh](https://squoosh.app) - Image compression by Google.
+- [TinyPNG](https://tinypng.com) - Smart PNG and JPEG compression.
 
 ## PDF Tools
 
