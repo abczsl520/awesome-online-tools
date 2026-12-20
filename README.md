@@ -42,6 +42,7 @@
 ## Image Tools
 
 - [ImgKit](https://img-kit.com) - 50+ image tools: resize, compress, convert, format changer.
+- [PixelArtHive](https://pixelarthive.com/) - Convert images to pixel art and upscale pixel-art sprites in the browser.
 - [TinyPNG](https://tinypng.com) - Smart PNG and JPEG compression.
 - [Squoosh](https://squoosh.app) - Image compression by Google.
 
