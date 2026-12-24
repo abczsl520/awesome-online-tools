@@ -19,6 +19,7 @@
 
 - [ConvKit](https://conv-kit.com) - 100+ unit conversion tools: weight, length, temperature, volume, speed, and more.
 - [Google Unit Converter](https://www.google.com/search?q=unit+converter) - Built into Google search.
+- [PitchShiftLab](https://pitchshiftlab.com/) - Free browser-local audio pitch (±12 semitones, 432 Hz), key, and pitch-locked BPM (0.5x–2.0x) converter with WAV/MP3 export and no signup.
 - [UnitConverters.net](https://www.unitconverters.net) - Comprehensive unit conversion site.
 
 ## Calculators
