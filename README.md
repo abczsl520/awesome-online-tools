@@ -41,6 +41,7 @@
 
 ## Image Tools
 
+- [CarveRelief PNG Bit Depth Checker](https://carverelief.com/tools/16-bit-depth-map-checker) - Read PNG bit depth and count gray levels locally before engraving.
 - [ImgKit](https://img-kit.com) - 50+ image tools: resize, compress, convert, format changer.
 - [TinyPNG](https://tinypng.com) - Smart PNG and JPEG compression.
 - [Squoosh](https://squoosh.app) - Image compression by Google.
