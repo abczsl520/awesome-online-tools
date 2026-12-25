@@ -26,6 +26,8 @@
 - [GoCalc](https://go-calc.com) - 65+ free calculators: BMI, mortgage, percentage, age, GPA, and more.
 - [Calculator.net](https://www.calculator.net) - Financial, fitness, math calculators.
 - [Desmos](https://www.desmos.com/calculator) - Graphing calculator.
+- [US Soccer Coaching License Pathway Guide](https://soccer-coaching-license-two.vercel.app/) - Free, no-signup license finder and cost guide for youth soccer coaches: next U.S. Soccer license in three taps, published host fees by level (D about $300–$550, C about $1,300–$1,950), Jan 1, 2027 pathway-change checker. Independent guide, not affiliated with U.S. Soccer.
+
 
 ## Text Tools
 
