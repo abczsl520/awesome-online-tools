@@ -29,6 +29,7 @@
 
 ## Text Tools
 
+- [Sofia Instagram Counter](https://www.sofia-post.com/en/tools/character-counter/instagram) - Count caption characters, mentions and hashtags in the browser.
 - [TxtTool](https://txt-tool.com) - 60+ text processing tools: word counter, case converter, diff checker.
 - [TextFixer](https://www.textfixer.com) - Online text tools.
 - [CyberChef](https://gchq.github.io/CyberChef/) - Data analysis and conversion.
