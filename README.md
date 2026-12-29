@@ -42,8 +42,9 @@
 ## Image Tools
 
 - [ImgKit](https://img-kit.com) - 50+ image tools: resize, compress, convert, format changer.
-- [TinyPNG](https://tinypng.com) - Smart PNG and JPEG compression.
+- [LobbyClip](https://www.lobbyclip.com/) - Free two-photo layout PNG downloads without signup; separate video generation is paid.
 - [Squoosh](https://squoosh.app) - Image compression by Google.
+- [TinyPNG](https://tinypng.com) - Smart PNG and JPEG compression.
 
 ## PDF Tools
 
