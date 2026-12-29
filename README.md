@@ -42,6 +42,7 @@
 ## Image Tools
 
 - [ImgKit](https://img-kit.com) - 50+ image tools: resize, compress, convert, format changer.
+- [Minecraft Pixel Art](https://minecraft-pixel-art.com/editor/blueprint) - Convert an image into a Minecraft block blueprint with material counts and a PNG reference.
 - [TinyPNG](https://tinypng.com) - Smart PNG and JPEG compression.
 - [Squoosh](https://squoosh.app) - Image compression by Google.
 
