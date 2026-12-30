@@ -35,6 +35,7 @@
 
 ## Developer Tools
 
+- [Altworthy](https://altworthy.com/alternatives/github) - Compare GitHub alternatives by owner, licence and self-hosting support.
 - [RunDev](https://run-dev.com) - 55+ dev tools: JSON formatter, regex tester, Base64 encoder, code minifier.
 - [DevDocs](https://devdocs.io) - API documentation browser.
 - [JSON Editor Online](https://jsoneditoronline.org) - Edit and format JSON.
