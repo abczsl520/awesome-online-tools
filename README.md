@@ -50,6 +50,7 @@
 - [ThePDF](https://the-pdf.com) - 55+ PDF tools: merge, split, compress, convert, edit.
 - [iLovePDF](https://www.ilovepdf.com) - PDF tools collection.
 - [SmallPDF](https://smallpdf.com) - PDF tools and converter.
+- [PDFCraft](https://freewebapp.pages.dev/pdfcraft) - Free browser-based PDF tools: merge, split, compress and convert, no sign-up.
 
 ## SEO Tools
 
