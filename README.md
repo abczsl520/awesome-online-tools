@@ -60,6 +60,7 @@
 ## Download Tools
 
 - [DlKit](https://dl-kit.com) - 55+ download and conversion tools for video, audio, and files.
+- [TwitterGIF](https://twittergif.com/twitter-gif-downloader) - Save an animation from a public X post as a GIF or keep the original MP4.
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp) - Command-line video downloader.
 - [cobalt](https://cobalt.tools) - Social media content downloader.
 
