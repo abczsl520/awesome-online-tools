@@ -26,6 +26,7 @@
 - [GoCalc](https://go-calc.com) - 65+ free calculators: BMI, mortgage, percentage, age, GPA, and more.
 - [Calculator.net](https://www.calculator.net) - Financial, fitness, math calculators.
 - [Desmos](https://www.desmos.com/calculator) - Graphing calculator.
+- [Eat the Earth utensil calculator](https://www.eattheearthguide.fyi/upgrades) - Calculate unlocked game utensils and calories remaining for the next unlock, free without an account.
 
 ## Text Tools
 
